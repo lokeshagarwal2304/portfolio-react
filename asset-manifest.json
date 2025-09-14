@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/portfolio-react/static/css/main.406904d8.css",
+    "main.js": "/portfolio-react/static/js/main.9718309c.js",
+    "static/media/HeroImage.jpg": "/portfolio-react/static/media/HeroImage.e6a0d380e075523e2285.jpg",
+    "index.html": "/portfolio-react/index.html",
+    "main.406904d8.css.map": "/portfolio-react/static/css/main.406904d8.css.map",
+    "main.9718309c.js.map": "/portfolio-react/static/js/main.9718309c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.406904d8.css",
+    "static/js/main.9718309c.js"
+  ]
+}
